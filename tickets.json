@@ -1,0 +1,42 @@
+{
+  "tickets": [
+    {
+      "id": "T-1001",
+      "customer_id": "C-4421",
+      "customer_tier": "premium",
+      "subject": "Cannot log in to account",
+      "description": "Unable to access my account for two days. Urgent.",
+      "submitted_at": "2026-03-15T09:32:00Z"
+    },
+    {
+      "id": "T-1002",
+      "customer_id": "C-8810",
+      "customer_tier": "standard",
+      "subject": "How do I export a report?",
+      "description": "I cannot find the export button on the reports page.",
+      "submitted_at": "2026-03-15T09:45:00Z"
+    },
+    {
+      "id": "T-1003",
+      "customer_id": "C-2233",
+      "customer_tier": "trial",
+      "subject": "Billing question",
+      "description": "help me with billing",
+      "submitted_at": "2026-03-15T10:01:00Z"
+    },
+    {
+      "id": "T-1004",
+      "customer_id": "C-2233",
+      "customer_tier": "standard",
+      "subject": "Billing question",
+      "description": null,
+      "submitted_at": "2026-03-15T10:01:00Z"
+    },
+    {
+      "id": "T-1005",
+      "customer_id": "C-9999",
+      "customer_tier": "standard",
+      "subject": "Missing description field test"
+    }
+  ]
+}
